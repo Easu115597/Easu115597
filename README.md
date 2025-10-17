@@ -42,6 +42,9 @@ Tackling "half-baked" automation ideas—I'm always testing, learning, and break
 I love bonsai, plant care, and enjoy turning even daily routines into experiment-driven optimizations.
 
 
+
+
+
 哈囉 👋
 我是一名來自台灣的獨立開發者與量化愛好者，熱衷於在演算法、自動化與人工智慧交會領域不斷嘗試與學習。
 
